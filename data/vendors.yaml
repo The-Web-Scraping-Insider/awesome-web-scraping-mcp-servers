@@ -12,6 +12,7 @@
 - {id: exa, name: Exa, site: https://exa.ai, kind: "Search API"}
 - {id: firecrawl, name: Firecrawl, site: https://firecrawl.dev, kind: "Scraping & crawling API"}
 - {id: geekflare, name: Geekflare, site: https://geekflare.com/mcp/, kind: "Scraping & web tools API"}
+- {id: groundsocial, name: Groundsocial, site: https://groundsocial.dev, kind: "Social & web data API"}
 - {id: hyperbrowser, name: Hyperbrowser, site: https://www.hyperbrowser.ai, kind: "Cloud browsers"}
 - {id: jina, name: Jina AI, site: https://jina.ai, kind: "Reader & search API"}
 - {id: mcp-project, name: Model Context Protocol, site: https://modelcontextprotocol.io, kind: "Reference servers"}
