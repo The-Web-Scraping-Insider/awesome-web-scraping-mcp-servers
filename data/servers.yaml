@@ -600,3 +600,18 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: gmapsscraper-mcp
+  name: GMapsScraper MCP
+  author: gmapsscraper
+  type: official-tool
+  category: search-extraction
+  repo: gmapsscraper/gmapsscraper-mcp
+  url: https://gmapsscraper.io
+  description: Extract Google Maps business names, phones, emails, websites and ratings for AI agents.
+  hosting: local
+  paid_api: true
+  free_tier: 10 credits on free tier
+  capabilities: [structured-extraction, open-source]
+  install: npx -y @gmapsscraper/mcp
+  added: 2026-12-05
