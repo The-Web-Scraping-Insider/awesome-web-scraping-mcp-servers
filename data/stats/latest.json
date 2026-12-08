@@ -3,14 +3,14 @@
     "ChromeDevTools/chrome-devtools-mcp": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-07T16:16:41Z",
-      "stars": 61676
+      "pushed_at": "2026-12-08T15:10:55Z",
+      "stars": 62110
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-07T10:06:06Z",
-      "stars": 108412
+      "pushed_at": "2026-12-08T12:34:31Z",
+      "stars": 108522
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-07T16:57:34Z",
-      "stars": 23627
+      "pushed_at": "2026-12-08T16:36:42Z",
+      "stars": 23640
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -52,18 +52,18 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-02-23T03:24:23Z",
-      "stars": 430
+      "stars": 432
     },
     "apify/apify-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-07T13:47:05Z",
-      "stars": 19668
+      "pushed_at": "2026-12-08T15:11:31Z",
+      "stars": 19837
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-06T07:30:34Z",
+      "pushed_at": "2026-12-08T06:59:07Z",
       "stars": 2803
     },
     "browserbase/mcp-server-browserbase": {
@@ -76,7 +76,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-11-12T16:35:15Z",
-      "stars": 7457
+      "stars": 7465
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -88,7 +88,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-02T01:44:22Z",
-      "stars": 5307
+      "stars": 5312
     },
     "executeautomation/mcp-playwright": {
       "archived": false,
@@ -99,14 +99,14 @@
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-07T10:21:23Z",
-      "stars": 8014
+      "pushed_at": "2026-12-08T15:18:04Z",
+      "stars": 8023
     },
     "hyperbrowserai/mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2025-11-20T01:32:08Z",
-      "stars": 794
+      "stars": 793
     },
     "kontext-dev/browser-use-mcp-server": {
       "archived": false,
@@ -117,20 +117,20 @@
     "microsoft/playwright-mcp": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-07T14:13:20Z",
-      "stars": 40674
+      "pushed_at": "2026-12-07T22:30:17Z",
+      "stars": 40775
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-05T09:05:23Z",
-      "stars": 92625
+      "pushed_at": "2026-12-08T06:32:44Z",
+      "stars": 92650
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-07T14:08:01Z",
-      "stars": 2102
+      "pushed_at": "2026-12-08T14:06:21Z",
+      "stars": 2104
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
@@ -142,7 +142,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-11-24T15:16:44Z",
-      "stars": 694
+      "stars": 695
     },
     "oxylabs/oxylabs-mcp": {
       "archived": false,
@@ -166,7 +166,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-11-18T12:15:06Z",
-      "stars": 2513
+      "stars": 2512
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
@@ -178,7 +178,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-11-30T11:27:36Z",
-      "stars": 88606
+      "stars": 88644
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -208,8 +208,8 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-01T21:49:15Z",
-      "stars": 835
+      "stars": 836
     }
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }

@@ -7,7 +7,7 @@ Run ready-made scrapers for popular sites (Amazon, LinkedIn, Google Maps, TikTok
 
 ## Official
 
-- [**Apify MCP**](https://github.com/apify/apify-mcp-server) by [Apify](https://apify.com) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 19.7K (+1107 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
+- [**Apify MCP**](https://github.com/apify/apify-mcp-server) by [Apify](https://apify.com) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 19.8K (+1018 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
 
 <details><summary>Install / connect</summary>
 
