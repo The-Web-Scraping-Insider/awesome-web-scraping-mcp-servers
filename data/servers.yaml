@@ -600,3 +600,16 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: openany-tripadvisor-travel-research-mcp
+  name: Tripadvisor Travel Research MCP
+  author: siopenany
+  type: community
+  category: search-extraction
+  url: https://github.com/siopenany/just-mcps/tree/main/packages/tripadvisor-travel-research-mcp
+  description: Tripadvisor listings and reviews for destination and hotel research briefs. Local stdio server powered by OpenAny, The B2A Gateway (https://openany.si).
+  hosting: local
+  paid_api: true
+  capabilities: [structured-extraction]
+  install: npx -y @openanysi/tripadvisor-travel-research-mcp
+  added: 2026-12-09
