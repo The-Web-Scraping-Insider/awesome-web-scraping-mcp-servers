@@ -7,9 +7,9 @@ Browser debugging & automation · [https://github.com/ChromeDevTools/chrome-devt
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Local Browser Control | 🏠 Local | 62.1K | 100.0 |
+| [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Local Browser Control | 🏠 Local | 62.9K | 100.0 |
 
-- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 62.1K (+2023 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 62.9K (+2785 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 

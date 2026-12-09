@@ -7,8 +7,8 @@ Web search, URL-to-markdown readers and structured extraction.
 
 ## Official
 
-- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) by [Model Context Protocol](https://modelcontextprotocol.io) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.7K† (+228 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
-- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) by [Exa](https://exa.ai) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+24 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
+- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) by [Model Context Protocol](https://modelcontextprotocol.io) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.7K† (+269 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
+- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) by [Exa](https://exa.ai) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+27 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
 - [**Tavily MCP**](https://github.com/tavily-ai/tavily-mcp) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and crawling through the Tavily API.<br><sub>⭐ 2.5K (+2 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `Search` · `Crawl` · `Markdown`</sub>
 - [**AgentQL MCP**](https://github.com/tinyfish-io/agentql-mcp) by [AgentQL (TinyFish)](https://www.agentql.com) - Extract structured data from web pages with AgentQL queries.<br><sub>⭐ 185 · 🏠 Local · 🔑 API key · `JSON` · `JS`</sub>
 - [**Jina AI MCP**](https://mcp.jina.ai) by [Jina AI](https://jina.ai) - Read URLs and PDFs as markdown, web and academic search, screenshots and reranking.<br><sub>☁️ Hosted · 🆓 Free · `Search` · `Markdown` · `Screenshots`</sub>
@@ -33,7 +33,7 @@ Remote: https://mcp.jina.ai/v1
 
 ## Community
 
-- [**fetch-mcp**](https://github.com/zcaceres/fetch-mcp) by [@zcaceres](https://github.com/zcaceres) - Fetch web content as HTML, JSON, plain text or markdown.<br><sub>⭐ 836 (+1 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
+- [**fetch-mcp**](https://github.com/zcaceres/fetch-mcp) by [@zcaceres](https://github.com/zcaceres) - Fetch web content as HTML, JSON, plain text or markdown.<br><sub>⭐ 835 · 🏠 Local · 🆓 Free · `Markdown`</sub>
 - [**Spider Cloud MCP**](https://github.com/willbohn/spider-mcp) by [@willbohn](https://github.com/willbohn) - Scrape, crawl, search, extract links and take screenshots through the Spider Cloud API.<br><sub>⭐ 1 · 🏠 Local · 🔑 API key · `Anti-bot` · `JS` · `Crawl` · `Search` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
