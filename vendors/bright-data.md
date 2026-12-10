@@ -7,9 +7,9 @@ Proxies, unblocker & scraping APIs · [https://brightdata.com](https://brightdat
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 2.8K | 75.9 |
+| [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 2.8K | 75.7 |
 
-- [**Bright Data MCP**](https://github.com/brightdata/brightdata-mcp) - Search engines, markdown scraping, structured data for major platforms and a scraping browser, with bot-detection bypass and CAPTCHA solving.<br><sub>⭐ 2.8K (+64 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 5,000 requests/month · `Anti-bot` · `JS` · `Browser` · `Search` · `JSON` · `Proxies` · `Markdown`</sub>
+- [**Bright Data MCP**](https://github.com/brightdata/brightdata-mcp) - Search engines, markdown scraping, structured data for major platforms and a scraping browser, with bot-detection bypass and CAPTCHA solving.<br><sub>⭐ 2.8K (+13 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 5,000 requests/month · `Anti-bot` · `JS` · `Browser` · `Search` · `JSON` · `Proxies` · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 

@@ -9,7 +9,7 @@ Cloud browsers · [https://www.browserbase.com](https://www.browserbase.com)
 |---|---|---|---:|---:|
 | [Browserbase MCP](https://github.com/browserbase/mcp-server-browserbase) | Cloud Browsers | ☁️ Hosted · 🏠 Local | 3.4K | 31.3 |
 
-- [**Browserbase MCP**](https://github.com/browserbase/mcp-server-browserbase) - Cloud browsers driven by natural-language actions through Stagehand, with sessions, screenshots and parallel browsers.<br><sub>⭐ 3.4K · 📦 Archived · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1 browser hour/month · `Browser` · `JS` · `Anti-bot` · `Screenshots`</sub>
+- [**Browserbase MCP**](https://github.com/browserbase/mcp-server-browserbase) - Cloud browsers driven by natural-language actions through Stagehand, with sessions, screenshots and parallel browsers.<br><sub>⭐ 3.4K (+1 this week) · 📦 Archived · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1 browser hour/month · `Browser` · `JS` · `Anti-bot` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 

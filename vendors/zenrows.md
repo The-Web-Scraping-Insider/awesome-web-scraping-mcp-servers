@@ -9,7 +9,7 @@ Scraping API · [https://www.zenrows.com](https://www.zenrows.com)
 |---|---|---|---:|---:|
 | [ZenRows MCP](https://github.com/ZenRows/zenrows-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 23 | 39.4 |
 
-- [**ZenRows MCP**](https://github.com/ZenRows/zenrows-mcp) - Fetch live web content from sites that block bots, through the ZenRows scraping API.<br><sub>⭐ 23 (+1 this week) · ☁️ Hosted · 🏠 Local · 🔑 API key · `Anti-bot` · `JS` · `Proxies` · `Markdown`</sub>
+- [**ZenRows MCP**](https://github.com/ZenRows/zenrows-mcp) - Fetch live web content from sites that block bots, through the ZenRows scraping API.<br><sub>⭐ 23 · ☁️ Hosted · 🏠 Local · 🔑 API key · `Anti-bot` · `JS` · `Proxies` · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 

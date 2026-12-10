@@ -7,9 +7,9 @@ Search API · [https://exa.ai](https://exa.ai)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Search & Content Extraction | ☁️ Hosted · 🏠 Local | 5.3K | 79.8 |
+| [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Search & Content Extraction | ☁️ Hosted · 🏠 Local | 5.3K | 79.6 |
 
-- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+27 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
+- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+26 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 

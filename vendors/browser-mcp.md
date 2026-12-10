@@ -7,9 +7,9 @@ Local browser control · [https://browsermcp.io](https://browsermcp.io)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Browser MCP](https://github.com/browsermcp/mcp) | Local Browser Control | 🏠 Local | 7.5K | 79.1 |
+| [Browser MCP](https://github.com/browsermcp/mcp) | Local Browser Control | 🏠 Local | 7.5K | 78.9 |
 
-- [**Browser MCP**](https://github.com/browsermcp/mcp) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+32 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
+- [**Browser MCP**](https://github.com/browsermcp/mcp) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+30 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
 

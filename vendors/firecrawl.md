@@ -7,9 +7,9 @@ Scraping & crawling API · [https://firecrawl.dev](https://firecrawl.dev)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 8K | 84.2 |
+| [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 8K | 84.1 |
 
-- [**Firecrawl MCP**](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, map, crawl and extract structured data, with screenshots and page interaction; works with Firecrawl cloud or self-hosted.<br><sub>⭐ 8K (+61 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `JS` · `Crawl` · `Search` · `JSON` · `Markdown` · `Screenshots`</sub>
+- [**Firecrawl MCP**](https://github.com/firecrawl/firecrawl-mcp-server) - Search, scrape, map, crawl and extract structured data, with screenshots and page interaction; works with Firecrawl cloud or self-hosted.<br><sub>⭐ 8K (+59 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `JS` · `Crawl` · `Search` · `JSON` · `Markdown` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 

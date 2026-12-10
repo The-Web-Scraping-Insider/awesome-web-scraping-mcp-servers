@@ -7,7 +7,7 @@ Cloud browsers · [https://www.hyperbrowser.ai](https://www.hyperbrowser.ai)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Hyperbrowser MCP](https://github.com/hyperbrowserai/mcp) | Cloud Browsers | 🏠 Local | 792 | 51.4 |
+| [Hyperbrowser MCP](https://github.com/hyperbrowserai/mcp) | Cloud Browsers | 🏠 Local | 792 | 51.3 |
 
 - [**Hyperbrowser MCP**](https://github.com/hyperbrowserai/mcp) - Scrape, extract structured data and crawl pages using Hyperbrowser's cloud browsers.<br><sub>⭐ 792 · 🏠 Local · 🔑 API key · `Browser` · `JS` · `Crawl` · `JSON` · `Anti-bot`</sub>
 

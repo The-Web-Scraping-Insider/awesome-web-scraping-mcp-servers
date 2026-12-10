@@ -7,9 +7,9 @@ Let the agent drive a browser on your own machine with Playwright, Selenium or C
 
 ## Official
 
-- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) by [Chrome DevTools (Google)](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 62.9K (+2785 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
-- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) by [Microsoft](https://playwright.dev) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 40.8K (+429 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
-- [**Browser MCP**](https://github.com/browsermcp/mcp) by [Browser MCP](https://browsermcp.io) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+32 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
+- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) by [Chrome DevTools (Google)](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 63.3K (+3049 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) by [Microsoft](https://playwright.dev) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 40.9K (+433 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Browser MCP**](https://github.com/browsermcp/mcp) by [Browser MCP](https://browsermcp.io) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+30 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
 
@@ -29,7 +29,7 @@ npx @browsermcp/mcp@latest
 - [**Playwright MCP Server**](https://github.com/executeautomation/mcp-playwright) by [@executeautomation](https://github.com/executeautomation) - Playwright browser and API automation for Claude Desktop, Cursor, Cline and other clients.<br><sub>⭐ 5.7K (+3 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
 - [**browser-use-mcp-server**](https://github.com/kontext-dev/browser-use-mcp-server) by [@kontext-dev](https://github.com/kontext-dev) - Run browser-use as an MCP server over SSE or stdio, with Docker and VNC support.<br><sub>⭐ 849 · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
 - [**mcp-server-browser-use**](https://github.com/Saik0s/mcp-browser-use) by [@Saik0s](https://github.com/Saik0s) - Wraps the browser-use agent so an MCP client can hand it natural-language browsing and research tasks.<br><sub>⭐ 971 (+1 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `JSON`</sub>
-- [**Selenium MCP**](https://github.com/angiejones/mcp-selenium) by [@angiejones](https://github.com/angiejones) - Control browsers through Selenium WebDriver.<br><sub>⭐ 432 (+1 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
+- [**Selenium MCP**](https://github.com/angiejones/mcp-selenium) by [@angiejones](https://github.com/angiejones) - Control browsers through Selenium WebDriver.<br><sub>⭐ 431 · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
 
