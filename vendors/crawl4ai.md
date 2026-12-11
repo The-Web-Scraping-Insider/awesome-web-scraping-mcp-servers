@@ -7,9 +7,9 @@ Open-source crawler · [https://crawl4ai.com](https://crawl4ai.com)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Self-hosted Crawlers | ☁️ Hosted · 🏠 Local | 88.8K | 90.3 |
+| [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Self-hosted Crawlers | ☁️ Hosted · 🏠 Local | 88.9K | 90.1 |
 
-- [**Crawl4AI (built-in MCP)**](https://docs.crawl4ai.com) - Crawl4AI's Docker server exposes an MCP endpoint for crawling, scraping, screenshots, PDFs and extraction.<br><sub>⭐ 88.8K† (+402 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Crawl` · `JS` · `JSON` · `Markdown` · `Screenshots`</sub>
+- [**Crawl4AI (built-in MCP)**](https://docs.crawl4ai.com) - Crawl4AI's Docker server exposes an MCP endpoint for crawling, scraping, screenshots, PDFs and extraction.<br><sub>⭐ 88.9K† (+399 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Crawl` · `JS` · `JSON` · `Markdown` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 

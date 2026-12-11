@@ -9,7 +9,7 @@ AI browser automation · [https://www.skyvern.com](https://www.skyvern.com)
 |---|---|---|---:|---:|
 | [Skyvern MCP](https://github.com/Skyvern-AI/skyvern) | Cloud Browsers | ☁️ Hosted · 🏠 Local | 23.7K | 81.8 |
 
-- [**Skyvern MCP**](https://github.com/Skyvern-AI/skyvern) - Vision-plus-DOM browser agent for multi-step jobs like logging in, filling forms and downloading files; self-hosted or Skyvern Cloud.<br><sub>⭐ 23.7K† (+60 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Browser` · `JS` · `JSON`</sub>
+- [**Skyvern MCP**](https://github.com/Skyvern-AI/skyvern) - Vision-plus-DOM browser agent for multi-step jobs like logging in, filling forms and downloading files; self-hosted or Skyvern Cloud.<br><sub>⭐ 23.7K† (+54 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Browser` · `JS` · `JSON`</sub>
 
 <details><summary>Install / connect</summary>
 
