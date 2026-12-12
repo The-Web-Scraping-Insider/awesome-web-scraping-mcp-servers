@@ -489,6 +489,21 @@
   install: "Remote: https://mcp.jina.ai/v1"
   added: 2026-11-26
 
+- id: keenable-mcp
+  name: Keenable MCP
+  vendor: keenable
+  type: official-vendor
+  category: search-extraction
+  repo: keenableai/keenable-mcp
+  description: Web search and page fetch that returns pages as clean markdown, served from Keenable's own web index.
+  hosting: hosted
+  endpoint: https://api.keenable.ai/mcp
+  paid_api: false
+  free_tier: 100K requests/month per organization with a free API key; keyless use is capped at 1,000 requests/hour per IP
+  capabilities: [search, markdown-output]
+  install: 'claude mcp add keenable --transport http https://api.keenable.ai/mcp --header "X-API-Key: YOUR_KEY"'
+  added: 2026-12-08
+
 - id: agentql-mcp
   name: AgentQL MCP
   vendor: agentql
