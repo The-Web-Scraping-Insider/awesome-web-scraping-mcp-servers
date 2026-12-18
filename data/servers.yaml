@@ -600,3 +600,17 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: hasproxy-mcp
+  name: HasProxy MCP
+  vendor: hasproxy
+  type: official-vendor
+  category: scraping-apis
+  repo: voltYazilim/hasproxy-mcp
+  description: Local stdio MCP server with 6 tools for proxy string parsing, geo-targeted residential endpoint generation, SOCKS5 UDP capability lookup, live IP/ASN checks, and scraping bandwidth estimation.
+  hosting: local
+  paid_api: false
+  free_tier: All 6 diagnostic and generator tools are free and open source (MIT); no API key required
+  capabilities: [proxies, open-source, structured-extraction]
+  install: npx -y hasproxy-mcp
+  added: 2026-12-18
