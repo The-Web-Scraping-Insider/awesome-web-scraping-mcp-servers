@@ -9,6 +9,7 @@
 - {id: chrome-devtools, name: Chrome DevTools (Google), site: https://github.com/ChromeDevTools/chrome-devtools-mcp, kind: "Browser debugging & automation"}
 - {id: crawl4ai, name: Crawl4AI, site: https://crawl4ai.com, kind: "Open-source crawler"}
 - {id: decodo, name: Decodo, site: https://decodo.com, kind: "Proxies & scraping APIs"}
+- {id: desearch, name: Desearch, site: https://desearch.ai, kind: "Web search and content extraction API"}
 - {id: exa, name: Exa, site: https://exa.ai, kind: "Search API"}
 - {id: firecrawl, name: Firecrawl, site: https://firecrawl.dev, kind: "Scraping & crawling API"}
 - {id: geekflare, name: Geekflare, site: https://geekflare.com/mcp/, kind: "Scraping & web tools API"}

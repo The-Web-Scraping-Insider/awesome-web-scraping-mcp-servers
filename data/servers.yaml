@@ -460,6 +460,20 @@
   install: npx -y tavily-mcp
   added: 2026-11-26
 
+- id: desearch-mcp
+  name: Desearch MCP
+  vendor: desearch
+  type: official-vendor
+  category: search-extraction
+  repo: Desearch-ai/mcp-desearch
+  description: Search the web and extract content from public pages in MCP clients.
+  hosting: both
+  endpoint: https://mcp.desearch.ai/mcp
+  paid_api: true
+  capabilities: [search, markdown-output]
+  install: npx -y desearch-mcp-server@latest
+  added: 2026-12-08
+
 - id: exa-mcp
   name: Exa MCP
   vendor: exa
