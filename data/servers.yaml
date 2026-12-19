@@ -128,6 +128,21 @@
   install: "Remote: https://mcp.scrapfly.io/mcp"
   added: 2026-11-26
 
+- id: handlehaul-mcp
+  name: HandleHaul MCP
+  vendor: handlehaul
+  type: official-vendor
+  category: scraping-apis
+  url: https://api.handlehaul.com/docs/mcp
+  description: Retrieves public Instagram and TikTok profiles, posts, comments, video metrics and TikTok transcripts from a handle or link.
+  hosting: hosted
+  endpoint: https://api.handlehaul.com/mcp
+  paid_api: true
+  free_tier: "Free sample data in the sandbox, plus 20 live calls after webmail verification or 100 with a work email"
+  capabilities: [structured-extraction, search]
+  install: "Remote: https://api.handlehaul.com/mcp (X-Api-Key header)"
+  added: 2026-12-19
+
 - id: scrapingbee-mcp
   name: ScrapingBee MCP
   vendor: scrapingbee
