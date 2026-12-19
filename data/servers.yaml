@@ -134,7 +134,7 @@
   type: official-vendor
   category: scraping-apis
   url: https://api.handlehaul.com/docs/mcp
-  description: Retrieves public social media data across platforms, including YouTube transcripts, Reddit discussions, Instagram Reels and TikTok video metrics.
+  description: Retrieves public social media profiles, posts, engagement metrics, comments and video transcripts for creator research and trend analysis.
   hosting: hosted
   endpoint: https://api.handlehaul.com/mcp
   paid_api: true
