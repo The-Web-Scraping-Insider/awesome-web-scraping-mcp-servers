@@ -217,6 +217,21 @@
   install: npx -y @apify/actors-mcp-server
   added: 2026-11-26
 
+- id: groundsocial-mcp
+  name: Groundsocial MCP
+  vendor: groundsocial
+  type: official-vendor
+  category: marketplaces
+  url: https://groundsocial.dev/mcp
+  description: Public posts, comments, profiles and search from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn and more) in each platform's own JSON, plus web search and page-to-markdown scraping.
+  hosting: hosted
+  endpoint: https://api.groundsocial.dev/mcp
+  paid_api: true
+  free_tier: 100 credits on signup (one-time)
+  capabilities: [structured-extraction, search, crawling, markdown-output]
+  install: "Remote: https://api.groundsocial.dev/mcp"
+  added: 2026-12-04
+
 # --------------------------------------------------------------------------
 # Cloud browsers
 # --------------------------------------------------------------------------
