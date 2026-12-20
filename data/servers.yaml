@@ -600,3 +600,18 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: adscrawl-mcp
+  name: AdsCrawl MCP
+  vendor: adscrawl
+  type: official-vendor
+  category: cloud-browsers
+  url: https://app.adscrawl.net/install/mcp.md
+  description: Provides a hosted remote MCP endpoint for AdsCrawl cloud-browser automation and web-data extraction.
+  hosting: hosted
+  endpoint: https://api.adscrawl.net/mcp
+  paid_api: true
+  free_tier: 500 one-time trial credits
+  capabilities: [browser-control, js-rendering, structured-extraction, markdown-output, screenshots]
+  install: claude mcp add --scope user --transport http adscrawl https://api.adscrawl.net/mcp
+  added: 2026-12-19
