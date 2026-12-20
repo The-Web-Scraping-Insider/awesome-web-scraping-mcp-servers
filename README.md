@@ -241,6 +241,7 @@ pip install "scrapling[ai]" && scrapling mcp
 - [**Tavily MCP**](https://github.com/tavily-ai/tavily-mcp) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and crawling through the Tavily API.<br><sub>⭐ 2.5K (+14 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `Search` · `Crawl` · `Markdown`</sub>
 - [**AgentQL MCP**](https://github.com/tinyfish-io/agentql-mcp) by [AgentQL (TinyFish)](https://www.agentql.com) - Extract structured data from web pages with AgentQL queries.<br><sub>⭐ 186 (+1 this week) · 🏠 Local · 🔑 API key · `JSON` · `JS`</sub>
 - [**Jina AI MCP**](https://mcp.jina.ai) by [Jina AI](https://jina.ai) - Read URLs and PDFs as markdown, web and academic search, screenshots and reranking.<br><sub>☁️ Hosted · 🆓 Free · `Search` · `Markdown` · `Screenshots`</sub>
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 <details><summary>Install / connect</summary>
 
