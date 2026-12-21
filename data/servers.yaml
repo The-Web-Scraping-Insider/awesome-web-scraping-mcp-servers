@@ -198,6 +198,20 @@
   install: see https://github.com/ScrapeOps/scrapeops-mcp-server
   added: 2026-11-26
 
+- id: speedyhub-proxy
+  name: SpeedyHub Residential Proxy MCP
+  vendor: speedyhub
+  type: official-vendor
+  category: scraping-apis
+  url: https://speedyhub.io/guides/mcp-residential-proxy-claude-cursor
+  description: Fetch a URL through a residential IP in a chosen country, list available locations, rotate the exit IP and check data usage.
+  hosting: hosted
+  endpoint: https://speedyhub.io/api/mcp
+  paid_api: true
+  capabilities: [proxies]
+  install: "Remote: https://speedyhub.io/api/mcp"
+  added: 2026-12-20
+
 # --------------------------------------------------------------------------
 # Marketplaces & pre-built scrapers
 # --------------------------------------------------------------------------
