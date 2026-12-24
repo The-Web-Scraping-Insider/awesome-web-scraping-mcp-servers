@@ -3,14 +3,14 @@
     "ChromeDevTools/chrome-devtools-mcp": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-23T11:10:25Z",
-      "stars": 64136
+      "pushed_at": "2026-12-24T10:13:33Z",
+      "stars": 64466
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-23T12:00:57Z",
-      "stars": 110340
+      "stars": 110449
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-23T12:05:01Z",
-      "stars": 23745
+      "pushed_at": "2026-12-24T12:18:13Z",
+      "stars": 23749
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -52,19 +52,19 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-02-23T03:24:23Z",
-      "stars": 433
+      "stars": 434
     },
     "apify/apify-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-23T12:09:25Z",
-      "stars": 22150
+      "pushed_at": "2026-12-24T09:34:16Z",
+      "stars": 22294
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-23T07:32:16Z",
-      "stars": 2812
+      "pushed_at": "2026-12-23T12:45:33Z",
+      "stars": 2814
     },
     "browserbase/mcp-server-browserbase": {
       "archived": true,
@@ -75,8 +75,8 @@
     "browsermcp/mcp": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T06:31:57Z",
-      "stars": 7534
+      "pushed_at": "2026-12-24T02:55:52Z",
+      "stars": 7537
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -88,7 +88,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-19T03:34:34Z",
-      "stars": 5364
+      "stars": 5371
     },
     "executeautomation/mcp-playwright": {
       "archived": false,
@@ -99,8 +99,8 @@
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-22T23:54:34Z",
-      "stars": 8131
+      "pushed_at": "2026-12-24T12:14:22Z",
+      "stars": 8135
     },
     "hyperbrowserai/mcp": {
       "archived": false,
@@ -117,20 +117,20 @@
     "microsoft/playwright-mcp": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T03:55:23Z",
-      "stars": 41367
+      "pushed_at": "2026-12-23T16:55:22Z",
+      "stars": 41411
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-21T03:41:25Z",
-      "stars": 93117
+      "stars": 93141
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-23T11:37:26Z",
-      "stars": 2146
+      "pushed_at": "2026-12-24T09:24:51Z",
+      "stars": 2148
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
@@ -141,8 +141,8 @@
     "oss-invisible/playwright_mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-23T12:19:01Z",
-      "stars": 609
+      "pushed_at": "2026-12-24T08:09:47Z",
+      "stars": 568
     },
     "oxylabs/oxylabs-mcp": {
       "archived": false,
@@ -165,20 +165,20 @@
     "tavily-ai/tavily-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-22T18:22:23Z",
-      "stars": 2545
+      "pushed_at": "2026-12-24T10:10:44Z",
+      "stars": 2547
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-01T18:29:26Z",
-      "stars": 186
+      "stars": 185
     },
     "unclecode/crawl4ai": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T12:15:32Z",
-      "stars": 89342
+      "pushed_at": "2026-12-24T12:09:29Z",
+      "stars": 89373
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -208,8 +208,8 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-01T21:49:15Z",
-      "stars": 837
+      "stars": 838
     }
   },
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
