@@ -217,6 +217,21 @@
   install: npx -y @apify/actors-mcp-server
   added: 2026-11-26
 
+- id: scrapersocial-mcp
+  name: ScraperSocial MCP
+  vendor: scrapersocial
+  type: official-vendor
+  category: marketplaces
+  url: https://scrapersocial.com/mcp/
+  description: Read public profiles, posts, comments, search results and video transcripts from TikTok, Instagram, LinkedIn, X and other social platforms as JSON.
+  hosting: hosted
+  endpoint: https://mcp.scrapersocial.com
+  paid_api: true
+  free_tier: 25 one-time credits
+  capabilities: [structured-extraction]
+  install: claude mcp add --transport http scrapersocial https://mcp.scrapersocial.com
+  added: 2026-12-25
+
 # --------------------------------------------------------------------------
 # Cloud browsers
 # --------------------------------------------------------------------------
