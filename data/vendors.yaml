@@ -22,6 +22,7 @@
 - {id: scrapegraphai, name: ScrapeGraphAI, site: https://scrapegraphai.com, kind: "AI scraping API"}
 - {id: scrapeops, name: ScrapeOps, site: https://scrapeops.io, kind: "Proxy aggregator & scraping tools"}
 - {id: scraperapi, name: ScraperAPI, site: https://www.scraperapi.com, kind: "Scraping API"}
+- {id: scrapersocial, name: ScraperSocial, site: https://scrapersocial.com, kind: "Social media data API"}
 - {id: scrapfly, name: Scrapfly, site: https://scrapfly.io, kind: "Scraping API"}
 - {id: scrapingbee, name: ScrapingBee, site: https://www.scrapingbee.com, kind: "Scraping API"}
 - {id: scrapling, name: Scrapling, site: https://github.com/D4Vinci/Scrapling, kind: "Open-source scraping library"}
