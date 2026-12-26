@@ -460,6 +460,21 @@
   install: npx -y tavily-mcp
   added: 2026-11-26
 
+- id: plainprobe-mcp
+  name: Plainprobe MCP tools
+  author: Plainprobe
+  type: community
+  category: search-extraction
+  repo: Plainprobe/plainprobe-mcp
+  description: Preset of Apify's hosted MCP server with two tools, YouTube transcripts and web pages or PDF, DOCX and PPTX files to Markdown.
+  hosting: hosted
+  endpoint: https://mcp.apify.com?tools=plainprobe/youtube-transcript-ai,plainprobe/url-to-markdown
+  paid_api: true
+  free_tier: first 100 transcripts and 100 pages free until 31 January 2027
+  capabilities: [js-rendering, markdown-output]
+  install: claude mcp add --transport http plainprobe "https://mcp.apify.com?tools=plainprobe/youtube-transcript-ai,plainprobe/url-to-markdown"
+  added: 2026-12-23
+
 - id: exa-mcp
   name: Exa MCP
   vendor: exa
