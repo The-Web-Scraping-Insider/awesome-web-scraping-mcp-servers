@@ -198,6 +198,21 @@
   install: see https://github.com/ScrapeOps/scrapeops-mcp-server
   added: 2026-11-26
 
+- id: hproxy-mcp
+  name: HProxy MCP
+  vendor: hproxy
+  type: official-vendor
+  category: scraping-apis
+  repo: hproxy-com/hproxy-mcp
+  description: Live free proxy list from HProxy's public pool, a live proxy checker (alive, protocols, anonymity, latency, location) and an IP lookup.
+  hosting: hosted
+  endpoint: https://mcp.hproxy.com/mcp
+  paid_api: false
+  free_tier: Works without a key or an account
+  capabilities: [open-source]
+  install: "Remote: https://mcp.hproxy.com/mcp"
+  added: 2026-12-26
+
 # --------------------------------------------------------------------------
 # Marketplaces & pre-built scrapers
 # --------------------------------------------------------------------------
