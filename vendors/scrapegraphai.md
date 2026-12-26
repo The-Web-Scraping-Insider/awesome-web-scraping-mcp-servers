@@ -9,7 +9,7 @@ AI scraping API · [https://scrapegraphai.com](https://scrapegraphai.com)
 |---|---|---|---:|---:|
 | [ScrapeGraph MCP](https://github.com/ScrapeGraphAI/scrapegraph-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 128 | 37.3 |
 
-- [**ScrapeGraph MCP**](https://github.com/ScrapeGraphAI/scrapegraph-mcp) - AI-powered extraction with natural-language prompts, markdown conversion, search scraping, smart crawling and agentic multi-step scraping.<br><sub>⭐ 128 (+1 this week) · ☁️ Hosted · 🏠 Local · 🔑 API key · `JS` · `Crawl` · `Search` · `JSON` · `Markdown`</sub>
+- [**ScrapeGraph MCP**](https://github.com/ScrapeGraphAI/scrapegraph-mcp) - AI-powered extraction with natural-language prompts, markdown conversion, search scraping, smart crawling and agentic multi-step scraping.<br><sub>⭐ 128 · ☁️ Hosted · 🏠 Local · 🔑 API key · `JS` · `Crawl` · `Search` · `JSON` · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 

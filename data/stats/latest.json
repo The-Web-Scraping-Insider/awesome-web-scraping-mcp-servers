@@ -3,14 +3,14 @@
     "ChromeDevTools/chrome-devtools-mcp": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-24T10:13:33Z",
-      "stars": 64686
+      "pushed_at": "2026-12-25T12:44:42Z",
+      "stars": 64762
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-25T02:28:09Z",
-      "stars": 110527
+      "pushed_at": "2026-12-25T19:24:28Z",
+      "stars": 110616
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -22,7 +22,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-02-11T02:40:55Z",
-      "stars": 970
+      "stars": 971
     },
     "ScrapeGraphAI/scrapegraph-mcp": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-25T11:48:09Z",
-      "stars": 23755
+      "pushed_at": "2026-12-26T11:36:01Z",
+      "stars": 23759
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -57,26 +57,26 @@
     "apify/apify-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-24T09:34:16Z",
-      "stars": 22427
+      "pushed_at": "2026-12-26T05:38:45Z",
+      "stars": 22561
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-23T12:45:33Z",
-      "stars": 2814
+      "stars": 2816
     },
     "browserbase/mcp-server-browserbase": {
       "archived": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-07-20T21:48:14Z",
-      "stars": 3396
+      "stars": 3397
     },
     "browsermcp/mcp": {
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-24T02:55:52Z",
-      "stars": 7545
+      "stars": 7547
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -99,8 +99,8 @@
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-25T05:44:48Z",
-      "stars": 8136
+      "pushed_at": "2026-12-26T10:17:33Z",
+      "stars": 8142
     },
     "hyperbrowserai/mcp": {
       "archived": false,
@@ -117,20 +117,20 @@
     "microsoft/playwright-mcp": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-23T16:55:22Z",
-      "stars": 41451
+      "pushed_at": "2026-12-26T00:58:04Z",
+      "stars": 41484
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-21T03:41:25Z",
-      "stars": 93168
+      "pushed_at": "2026-12-26T01:33:07Z",
+      "stars": 93190
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-25T11:58:57Z",
-      "stars": 2148
+      "pushed_at": "2026-12-26T10:47:11Z",
+      "stars": 2149
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
@@ -141,8 +141,8 @@
     "oss-invisible/playwright_mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-25T10:48:05Z",
-      "stars": 570
+      "pushed_at": "2026-12-26T03:39:48Z",
+      "stars": 571
     },
     "oxylabs/oxylabs-mcp": {
       "archived": false,
@@ -166,7 +166,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-24T10:10:44Z",
-      "stars": 2549
+      "stars": 2551
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
@@ -177,8 +177,8 @@
     "unclecode/crawl4ai": {
       "archived": false,
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-24T12:30:00Z",
-      "stars": 89402
+      "pushed_at": "2026-12-25T15:59:14Z",
+      "stars": 89452
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -211,5 +211,5 @@
       "stars": 838
     }
   },
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
