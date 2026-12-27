@@ -25,6 +25,7 @@
 - {id: scrapfly, name: Scrapfly, site: https://scrapfly.io, kind: "Scraping API"}
 - {id: scrapingbee, name: ScrapingBee, site: https://www.scrapingbee.com, kind: "Scraping API"}
 - {id: scrapling, name: Scrapling, site: https://github.com/D4Vinci/Scrapling, kind: "Open-source scraping library"}
+- {id: scrappey, name: Scrappey, site: https://scrappey.com, kind: "Scraping API"}
 - {id: skyvern, name: Skyvern, site: https://www.skyvern.com, kind: "AI browser automation"}
 - {id: steel, name: Steel, site: https://steel.dev, kind: "Cloud browsers"}
 - {id: tavily, name: Tavily, site: https://tavily.com, kind: "Search & extraction API"}
