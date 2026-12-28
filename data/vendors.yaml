@@ -29,3 +29,7 @@
 - {id: steel, name: Steel, site: https://steel.dev, kind: "Cloud browsers"}
 - {id: tavily, name: Tavily, site: https://tavily.com, kind: "Search & extraction API"}
 - {id: zenrows, name: ZenRows, site: https://www.zenrows.com, kind: "Scraping API"}
+- id: fieldgrid
+  name: FieldGrid
+  site: https://fieldgrid-mcp.pages.dev
+  kind: Public web data MCP server and REST API

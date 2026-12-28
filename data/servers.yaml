@@ -600,3 +600,18 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: fieldgrid-mcp
+  name: FieldGrid MCP
+  vendor: fieldgrid
+  type: official-vendor
+  category: marketplaces
+  repo: fieldgridapi/fieldgrid-mcp
+  description: Query live public JSON from Apple App Store, Google Play, Shopify stores, Shopify App Store, Chrome Web Store, ATS job boards, Y Combinator, Hacker News and Bluesky over Streamable HTTP MCP with built-in Skills over MCP.
+  hosting: both
+  endpoint: https://fg-api.viewcourier.com/mcp
+  paid_api: false
+  free_tier: 50 calls/day per IP, no API key required
+  capabilities: [structured-extraction, search, open-source]
+  install: "claude mcp add --transport http fieldgrid https://fg-api.viewcourier.com/mcp"
+  added: 2026-12-28
