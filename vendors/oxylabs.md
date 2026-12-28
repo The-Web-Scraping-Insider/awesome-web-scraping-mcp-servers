@@ -7,9 +7,9 @@ Proxies, unblocker & scraping APIs · [https://oxylabs.io](https://oxylabs.io)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 107 | 49.4 |
+| [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) | Scraping APIs & Unblockers | ☁️ Hosted · 🏠 Local | 109 | 49.4 |
 
-- [**Oxylabs MCP**](https://github.com/oxylabs/oxylabs-mcp) - Universal, Google and Amazon scrapers through the Web Scraper API, plus AI Studio tools for AI scraping, crawling, search and mapping.<br><sub>⭐ 107 · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 AI Studio credits; one-week Web Scraper API trial · `Anti-bot` · `JS` · `Proxies` · `Search` · `Crawl` · `JSON` · `Markdown`</sub>
+- [**Oxylabs MCP**](https://github.com/oxylabs/oxylabs-mcp) - Universal, Google and Amazon scrapers through the Web Scraper API, plus AI Studio tools for AI scraping, crawling, search and mapping.<br><sub>⭐ 109 (+2 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 AI Studio credits; one-week Web Scraper API trial · `Anti-bot` · `JS` · `Proxies` · `Search` · `Crawl` · `JSON` · `Markdown`</sub>
 
 <details><summary>Install / connect</summary>
 

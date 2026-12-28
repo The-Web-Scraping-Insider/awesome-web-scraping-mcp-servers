@@ -7,9 +7,9 @@ Scraping platform & Actor marketplace · [https://apify.com](https://apify.com)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Apify MCP](https://github.com/apify/apify-mcp-server) | Marketplaces & Pre-built Scrapers | ☁️ Hosted · 🏠 Local | 22.7K | 91.9 |
+| [Apify MCP](https://github.com/apify/apify-mcp-server) | Marketplaces & Pre-built Scrapers | ☁️ Hosted · 🏠 Local | 22.9K | 92.0 |
 
-- [**Apify MCP**](https://github.com/apify/apify-mcp-server) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 22.7K (+1006 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
+- [**Apify MCP**](https://github.com/apify/apify-mcp-server) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 22.9K (+1050 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
 
 <details><summary>Install / connect</summary>
 
