@@ -543,6 +543,35 @@
   install: npx @willbohn/spider-mcp
   added: 2026-11-26
 
+- id: daftipul-gtm-rag-mcp
+  name: DafTipul GTM & RAG Actors
+  author: omeir831
+  type: community
+  category: search-extraction
+  repo: omeir831/appify-gtm
+  description: Converts documentation and content pages to Markdown with RAG chunks, and extracts digital PDFs to Markdown, alongside store-lead, B2B enrichment and ATS job tools.
+  hosting: hosted
+  endpoint: https://mcp.apify.com/?tools=daftipul_studio/fast-website-markdown-rag-crawler,daftipul_studio/pdf-to-markdown-rag-extractor
+  paid_api: true
+  free_tier: $5/month platform usage
+  capabilities: [crawling, markdown-output, structured-extraction]
+  install: "Remote: https://mcp.apify.com/?tools=daftipul_studio/fast-website-markdown-rag-crawler,daftipul_studio/pdf-to-markdown-rag-extractor"
+  added: 2026-12-28
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # --------------------------------------------------------------------------
 # Self-hosted crawlers
 # --------------------------------------------------------------------------
