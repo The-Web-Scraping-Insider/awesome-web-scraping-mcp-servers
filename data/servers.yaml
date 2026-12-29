@@ -55,6 +55,21 @@
   install: npx -y firecrawl-mcp
   added: 2026-11-26
 
+- id: outscraper-mcp
+  name: Outscraper MCP
+  vendor: outscraper
+  type: official-vendor
+  category: scraping-apis
+  repo: outscraper/outscraper-mcp-server
+  description: Business listing search, Google Maps places and reviews extraction, and company data enrichment.
+  hosting: both
+  endpoint: https://api.outscraper.com/mcp
+  paid_api: true
+  free_tier: First 500 Google Maps businesses per 30 days
+  capabilities: [structured-extraction, search]
+  install: npx -y outscraper-mcp
+  added: 2026-12-29
+
 - id: oxylabs-mcp
   name: Oxylabs MCP
   vendor: oxylabs
