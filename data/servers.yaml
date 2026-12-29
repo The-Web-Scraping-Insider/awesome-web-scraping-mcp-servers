@@ -217,6 +217,21 @@
   install: npx -y @apify/actors-mcp-server
   added: 2026-11-26
 
+- id: mpdata-mcp
+  name: MPData
+  vendor: mpdata
+  type: official-vendor
+  category: marketplaces
+  url: https://mpdata.dev/docs/start/mcp
+  description: Read-only prices, stock, search results, reviews and sellers from the Ozon and Wildberries marketplaces.
+  hosting: hosted
+  endpoint: https://api.mpdata.dev/mcp
+  paid_api: true
+  free_tier: 1,000 credits/month
+  capabilities: [structured-extraction, search]
+  install: claude mcp add --transport http mpdata https://api.mpdata.dev/mcp
+  added: 2026-12-29
+
 # --------------------------------------------------------------------------
 # Cloud browsers
 # --------------------------------------------------------------------------
