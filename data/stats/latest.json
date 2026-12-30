@@ -3,14 +3,14 @@
     "ChromeDevTools/chrome-devtools-mcp": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-29T13:01:52Z",
-      "stars": 64944
+      "pushed_at": "2026-12-30T12:28:44Z",
+      "stars": 65002
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-26T16:04:24Z",
-      "stars": 110971
+      "stars": 111079
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-29T13:13:29Z",
-      "stars": 23785
+      "pushed_at": "2026-12-30T12:37:14Z",
+      "stars": 23789
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -57,26 +57,26 @@
     "apify/apify-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-29T09:18:15Z",
-      "stars": 23037
+      "pushed_at": "2026-12-30T09:45:06Z",
+      "stars": 23157
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-27T11:09:22Z",
-      "stars": 2822
+      "stars": 2821
     },
     "browserbase/mcp-server-browserbase": {
       "archived": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-07-20T21:48:14Z",
-      "stars": 3397
+      "stars": 3396
     },
     "browsermcp/mcp": {
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T01:51:11Z",
-      "stars": 7565
+      "stars": 7573
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -88,7 +88,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-19T03:34:34Z",
-      "stars": 5380
+      "stars": 5387
     },
     "executeautomation/mcp-playwright": {
       "archived": false,
@@ -99,14 +99,14 @@
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-29T10:20:05Z",
-      "stars": 8165
+      "pushed_at": "2026-12-30T09:57:42Z",
+      "stars": 8173
     },
     "hyperbrowserai/mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2025-11-20T01:32:08Z",
-      "stars": 791
+      "stars": 792
     },
     "kontext-dev/browser-use-mcp-server": {
       "archived": false,
@@ -118,19 +118,19 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-28T21:48:33Z",
-      "stars": 41643
+      "stars": 41673
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-26T01:33:07Z",
-      "stars": 93283
+      "stars": 93306
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-29T05:04:09Z",
-      "stars": 2153
+      "pushed_at": "2026-12-30T10:47:29Z",
+      "stars": 2155
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
@@ -148,7 +148,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-17T14:48:28Z",
-      "stars": 111
+      "stars": 112
     },
     "redf0x1/camofox-mcp": {
       "archived": false,
@@ -166,7 +166,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-24T10:10:44Z",
-      "stars": 2554
+      "stars": 2555
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
@@ -178,7 +178,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-25T15:59:14Z",
-      "stars": 89562
+      "stars": 89597
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -211,5 +211,5 @@
       "stars": 838
     }
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

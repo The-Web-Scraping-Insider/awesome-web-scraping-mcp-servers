@@ -7,9 +7,9 @@ Open-source scraping library · [https://github.com/D4Vinci/Scrapling](https://g
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Stealth & Anti-detect Browsers | 🏠 Local | 111K | 93.1 |
+| [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Stealth & Anti-detect Browsers | 🏠 Local | 111.1K | 93.0 |
 
-- [**Scrapling MCP**](https://github.com/D4Vinci/Scrapling) - Stealth HTTP and browser fetching with Cloudflare handling and CSS-selector extraction, from the Scrapling library.<br><sub>⭐ 111K† (+738 this week) · 🏠 Local · 🆓 Free · `Anti-bot` · `JS` · `Browser` · `JSON`</sub>
+- [**Scrapling MCP**](https://github.com/D4Vinci/Scrapling) - Stealth HTTP and browser fetching with Cloudflare handling and CSS-selector extraction, from the Scrapling library.<br><sub>⭐ 111.1K† (+739 this week) · 🏠 Local · 🆓 Free · `Anti-bot` · `JS` · `Browser` · `JSON`</sub>
 
 <details><summary>Install / connect</summary>
 
