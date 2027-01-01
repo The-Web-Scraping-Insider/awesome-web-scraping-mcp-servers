@@ -543,6 +543,21 @@
   install: npx @willbohn/spider-mcp
   added: 2026-11-26
 
+- id: datarelay-web-to-llm
+  name: DataRelay web to LLM
+  author: datarelay-tools
+  type: community
+  category: search-extraction
+  url: https://datarelay.tools/mcp/
+  description: Turn websites, articles, PDFs and audio into clean Markdown and text, with whole-site crawls, sitemaps, academic papers and Wayback Machine snapshots, through tools hosted on Apify.
+  hosting: hosted
+  endpoint: https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper
+  paid_api: true
+  free_tier: $5/month Apify platform usage
+  capabilities: [crawling, markdown-output, structured-extraction]
+  install: "Remote: https://mcp.apify.com?tools=datarelay/website-markdown-crawler,datarelay/article-extractor,datarelay/pdf-text-extractor,datarelay/media-transcriber,datarelay/sitemap-extractor,datarelay/academic-papers-scraper,datarelay/wayback-machine-scraper"
+  added: 2027-01-01
+
 # --------------------------------------------------------------------------
 # Self-hosted crawlers
 # --------------------------------------------------------------------------
