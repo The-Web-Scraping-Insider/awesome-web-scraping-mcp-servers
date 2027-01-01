@@ -11,6 +11,7 @@
 - {id: decodo, name: Decodo, site: https://decodo.com, kind: "Proxies & scraping APIs"}
 - {id: exa, name: Exa, site: https://exa.ai, kind: "Search API"}
 - {id: firecrawl, name: Firecrawl, site: https://firecrawl.dev, kind: "Scraping & crawling API"}
+- {id: gainflow, name: Gainflow, site: https://gainflow.ai, kind: "Web scraping and change monitoring API"}
 - {id: geekflare, name: Geekflare, site: https://geekflare.com/mcp/, kind: "Scraping & web tools API"}
 - {id: hyperbrowser, name: Hyperbrowser, site: https://www.hyperbrowser.ai, kind: "Cloud browsers"}
 - {id: jina, name: Jina AI, site: https://jina.ai, kind: "Reader & search API"}

@@ -128,6 +128,21 @@
   install: "Remote: https://mcp.scrapfly.io/mcp"
   added: 2026-11-26
 
+- id: gainflow-mcp
+  name: Gainflow MCP
+  vendor: gainflow
+  type: official-vendor
+  category: scraping-apis
+  url: https://docs.gainflow.ai/connect-ai-apps
+  description: Extracts Markdown or structured data from web pages and PDFs, crawls sites and monitors selected fields for changes.
+  hosting: hosted
+  endpoint: https://mcp.gainflow.ai/mcp
+  paid_api: true
+  free_tier: 1,000 credits per month without a card
+  capabilities: [js-rendering, crawling, structured-extraction, search, markdown-output]
+  install: "Remote: https://mcp.gainflow.ai/mcp"
+  added: 2026-12-20
+
 - id: scrapingbee-mcp
   name: ScrapingBee MCP
   vendor: scrapingbee
