@@ -4,13 +4,13 @@
       "archived": false,
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-30T12:28:44Z",
-      "stars": 65050
+      "stars": 65094
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-26T16:04:24Z",
-      "stars": 111191
+      "pushed_at": "2027-01-01T13:11:29Z",
+      "stars": 111267
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-31T12:55:54Z",
-      "stars": 23794
+      "pushed_at": "2027-01-01T13:22:33Z",
+      "stars": 23799
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -57,26 +57,26 @@
     "apify/apify-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-31T12:57:09Z",
-      "stars": 23341
+      "pushed_at": "2026-12-31T17:35:23Z",
+      "stars": 23442
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-31T07:18:38Z",
-      "stars": 2822
+      "pushed_at": "2026-12-31T14:44:55Z",
+      "stars": 2825
     },
     "browserbase/mcp-server-browserbase": {
       "archived": true,
       "license": "Apache-2.0",
       "pushed_at": "2026-07-20T21:48:14Z",
-      "stars": 3396
+      "stars": 3397
     },
     "browsermcp/mcp": {
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-29T01:51:11Z",
-      "stars": 7575
+      "stars": 7576
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -88,7 +88,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-19T03:34:34Z",
-      "stars": 5392
+      "stars": 5397
     },
     "executeautomation/mcp-playwright": {
       "archived": false,
@@ -99,14 +99,14 @@
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-31T03:52:17Z",
-      "stars": 8184
+      "pushed_at": "2026-12-31T13:21:03Z",
+      "stars": 8192
     },
     "hyperbrowserai/mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2025-11-20T01:32:08Z",
-      "stars": 792
+      "stars": 793
     },
     "kontext-dev/browser-use-mcp-server": {
       "archived": false,
@@ -118,31 +118,31 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-28T21:48:33Z",
-      "stars": 41712
+      "stars": 41735
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
       "pushed_at": "2026-12-31T05:07:41Z",
-      "stars": 93336
+      "stars": 93353
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-31T11:31:03Z",
-      "stars": 2156
+      "pushed_at": "2027-01-01T11:04:08Z",
+      "stars": 2158
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-29T11:39:07Z",
+      "pushed_at": "2027-01-01T13:03:10Z",
       "stars": 25
     },
     "oss-invisible/playwright_mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-29T01:11:09Z",
-      "stars": 573
+      "stars": 574
     },
     "oxylabs/oxylabs-mcp": {
       "archived": false,
@@ -166,7 +166,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-24T10:10:44Z",
-      "stars": 2558
+      "stars": 2560
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
@@ -178,7 +178,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-25T15:59:14Z",
-      "stars": 89624
+      "stars": 89672
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -189,7 +189,7 @@
     "whit3rabbit/camoufox-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-27T14:03:05Z",
+      "pushed_at": "2026-12-31T21:31:10Z",
       "stars": 61
     },
     "willbohn/spider-mcp": {
@@ -211,5 +211,5 @@
       "stars": 838
     }
   },
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
