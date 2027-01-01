@@ -29,3 +29,4 @@
 - {id: steel, name: Steel, site: https://steel.dev, kind: "Cloud browsers"}
 - {id: tavily, name: Tavily, site: https://tavily.com, kind: "Search & extraction API"}
 - {id: zenrows, name: ZenRows, site: https://www.zenrows.com, kind: "Scraping API"}
+- {id: everyinfra, name: EveryInfra, site: https://everyinfra.com, kind: "Pay-as-you-go web, social & search data APIs"}

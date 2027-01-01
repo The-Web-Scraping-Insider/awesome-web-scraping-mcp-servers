@@ -600,3 +600,30 @@
   capabilities: [crawling, js-rendering, open-source]
   install: pip install mcp-crawl4ai
   added: 2026-11-26
+
+- id: everyinfra-mcp
+  name: EveryInfra MCP
+  vendor: everyinfra
+  type: official-vendor
+  category: marketplaces
+  url: https://everyinfra.com/en/mcp-server
+  description: Hosted Streamable HTTP MCP covering 150+ platforms and 1,600+ structured web, social, e-commerce, and AI search APIs with pay-as-you-go USD pricing.
+  hosting: hosted
+  endpoint: https://api.everyinfra.com/mcp
+  paid_api: true
+  capabilities: [anti-bot, structured-extraction, search, markdown-output]
+  install: "HTTP endpoint: https://api.everyinfra.com/mcp"
+  added: 2026-12-25
+
+- id: read-any-mcp
+  name: read-any
+  author: open-data-benchmarks
+  type: community
+  category: search-extraction
+  repo: open-data-benchmarks/read-any
+  description: Zero-dependency MIT CLI and MCP server converting public URLs, RSS feeds, ArXiv papers, and GitHub repos into clean Markdown (-51% to -94% tokens).
+  hosting: local
+  paid_api: false
+  capabilities: [markdown-output, structured-extraction, open-source]
+  install: npx -y github:open-data-benchmarks/read-any mcp
+  added: 2026-12-25
