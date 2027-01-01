@@ -18,6 +18,7 @@
 - {id: microsoft, name: Microsoft, site: https://playwright.dev, kind: "Browser automation framework"}
 - {id: notte, name: Notte, site: https://www.notte.cc, kind: "Cloud browsers & web agents"}
 - {id: olostep, name: Olostep, site: https://www.olostep.com, kind: "Scraping & crawling API"}
+- {id: outscraper, name: Outscraper, site: https://outscraper.com, kind: "Business data & scraping API"}
 - {id: oxylabs, name: Oxylabs, site: https://oxylabs.io, kind: "Proxies, unblocker & scraping APIs"}
 - {id: scrapegraphai, name: ScrapeGraphAI, site: https://scrapegraphai.com, kind: "AI scraping API"}
 - {id: scrapeops, name: ScrapeOps, site: https://scrapeops.io, kind: "Proxy aggregator & scraping tools"}
