@@ -70,6 +70,20 @@
   install: uvx oxylabs-mcp
   added: 2026-11-26
 
+- id: scrappey-mcp
+  name: Scrappey MCP
+  vendor: scrappey
+  type: official-vendor
+  category: scraping-apis
+  repo: pim97/mcp-server-scrappey
+  description: Fetch pages in a hosted browser through the Scrappey API, run browser actions, keep sessions and take screenshots.
+  hosting: local
+  paid_api: true
+  free_tier: Free demo trial
+  capabilities: [js-rendering, browser-control, proxies, screenshots]
+  install: npx -y github:pim97/mcp-server-scrappey
+  added: 2026-12-27
+
 - id: zenrows-mcp
   name: ZenRows MCP
   vendor: zenrows
