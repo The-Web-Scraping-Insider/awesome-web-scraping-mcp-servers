@@ -7,9 +7,9 @@ Proxies & scraping APIs · [https://decodo.com](https://decodo.com)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [Decodo MCP](https://github.com/Decodo/mcp-web-scraper) | Scraping APIs & Unblockers | 🏠 Local | 46 | 44.4 |
+| [Decodo MCP](https://github.com/Decodo/mcp-web-scraper) | Scraping APIs & Unblockers | 🏠 Local | 45 | 44.0 |
 
-- [**Decodo MCP**](https://github.com/Decodo/mcp-web-scraper) - Connect agents to Decodo's Web Scraping API for live web data, with proxies and JS rendering.<br><sub>⭐ 46 · 🏠 Local · 🔑 Free tier: Free trial · `Anti-bot` · `JS` · `Proxies`</sub>
+- [**Decodo MCP**](https://github.com/Decodo/mcp-web-scraper) - Connect agents to Decodo's Web Scraping API for live web data, with proxies and JS rendering.<br><sub>⭐ 45 · 🏠 Local · 🔑 Free tier: Free trial · `Anti-bot` · `JS` · `Proxies`</sub>
 
 <details><summary>Install / connect</summary>
 
