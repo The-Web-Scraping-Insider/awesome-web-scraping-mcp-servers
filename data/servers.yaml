@@ -442,6 +442,22 @@
   install: npx -y camoufox-mcp-server
   added: 2026-11-26
 
+- id: martllm
+  name: MartLLM
+  vendor: martllm
+  type: official-vendor
+  category: search-extraction
+  repo: AL-Global-Org/martllm
+  catalog: true
+  description: Media and chat marketplace whose MCP server reads product pages into a brand kit, screenshots and redraws them, and returns model lists, which makes it a fetch-and-render tool rather than a plain browser.
+  hosting: hosted
+  endpoint: https://api.martllm.com/mcp
+  paid_api: true
+  free_tier: none, prepaid credit from $5
+  capabilities: [structured-extraction, screenshots]
+  install: npx martllm mcp
+  added: 2026-12-23
+
 # --------------------------------------------------------------------------
 # Search & content extraction
 # --------------------------------------------------------------------------
