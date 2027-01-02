@@ -543,6 +543,21 @@
   install: npx @willbohn/spider-mcp
   added: 2026-11-26
 
+- id: structmint-mcp
+  name: StructMint Automation MCP
+  vendor: structmint
+  type: official-vendor
+  category: search-extraction
+  repo: stqnbapxao-source/structmint-b2b-automation-kit
+  description: Remote MCP gateway and stdio CLI for OCR, Whisper audio transcription, bulk WebP/S3/R2 media extraction, Lighthouse audits and Sheets sync on Apify.
+  hosting: both
+  endpoint: https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp
+  paid_api: true
+  free_tier: "$0 gateway fee; Apify $5/month free platform credit"
+  capabilities: [crawling, structured-extraction, markdown-output, js-rendering]
+  install: npx -y structmint-mcp-bridge
+  added: 2026-12-07
+
 # --------------------------------------------------------------------------
 # Self-hosted crawlers
 # --------------------------------------------------------------------------
