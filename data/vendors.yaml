@@ -14,6 +14,7 @@
 - {id: geekflare, name: Geekflare, site: https://geekflare.com/mcp/, kind: "Scraping & web tools API"}
 - {id: hyperbrowser, name: Hyperbrowser, site: https://www.hyperbrowser.ai, kind: "Cloud browsers"}
 - {id: jina, name: Jina AI, site: https://jina.ai, kind: "Reader & search API"}
+- {id: keenable, name: Keenable, site: https://keenable.ai, kind: "Search & fetch API"}
 - {id: mcp-project, name: Model Context Protocol, site: https://modelcontextprotocol.io, kind: "Reference servers"}
 - {id: microsoft, name: Microsoft, site: https://playwright.dev, kind: "Browser automation framework"}
 - {id: notte, name: Notte, site: https://www.notte.cc, kind: "Cloud browsers & web agents"}
